@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MatchLab · Cedar Lane Rescue</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCIgdmlld0JveD0iMCAwIDQ4IDQ4IiBhcmlhLWhpZGRlbj0idHJ1ZSI+CjxwYXRoIGZpbGw9IiMwOTRmMzkiIGQ9Ik0yNCA0NEMxOCA0MCAyIDI5IDIgMTYgMiAzIDE3IDAgMjQgMTAgMzEgMCA0NiAzIDQ2IDE2IDQ2IDI5IDMwIDQwIDI0IDQ0WiIvPgo8ZyBmaWxsPSIjZmZjMzRiIj48ZWxsaXBzZSBjeD0iMTMiIGN5PSIyMiIgcng9IjIuOCIgcnk9IjQiIHRyYW5zZm9ybT0icm90YXRlKC0zMCAxMyAyMikiLz48ZWxsaXBzZSBjeD0iMjAiIGN5PSIxNiIgcng9IjMuMSIgcnk9IjQuNSIgdHJhbnNmb3JtPSJyb3RhdGUoLTEyIDIwIDE2KSIvPjxlbGxpcHNlIGN4PSIyOCIgY3k9IjE2IiByeD0iMy4xIiByeT0iNC41IiB0cmFuc2Zvcm09InJvdGF0ZSgxMiAyOCAxNikiLz48ZWxsaXBzZSBjeD0iMzUiIGN5PSIyMiIgcng9IjIuOCIgcnk9IjQiIHRyYW5zZm9ybT0icm90YXRlKDMwIDM1IDIyKSIvPjxwYXRoIGQ9Ik0xNSAzMUMxNSAyOCAyMSAyMSAyNCAyMVMzMyAyOCAzMyAzMUMzMyAzNyAyNyAzMyAyNCAzM1MxNSAzNyAxNSAzMVoiLz48L2c+PC9zdmc+">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="sponsor.css">
+</head>
+<body>
+<header class="mast"><div class="frame">
+<a class="brand" href="#give" aria-label="MatchLab home"><svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true">
+<path fill="#094f39" d="M24 44C18 40 2 29 2 16 2 3 17 0 24 10 31 0 46 3 46 16 46 29 30 40 24 44Z"/>
+<g fill="#ffc34b"><ellipse cx="13" cy="22" rx="2.8" ry="4" transform="rotate(-30 13 22)"/><ellipse cx="20" cy="16" rx="3.1" ry="4.5" transform="rotate(-12 20 16)"/><ellipse cx="28" cy="16" rx="3.1" ry="4.5" transform="rotate(12 28 16)"/><ellipse cx="35" cy="22" rx="2.8" ry="4" transform="rotate(30 35 22)"/><path d="M15 31C15 28 21 21 24 21S33 28 33 31C33 37 27 33 24 33S15 37 15 31Z"/></g></svg>MatchLab</a>
+<nav aria-label="Main"><a href="#give">Give</a><a href="#sponsor">Sponsor desk</a><a href="#receipts">Receipts<span id="qty"></span></a></nav>
+<span class="flag"><i></i>Demo · RM</span>
+</div></header>
+<main class="frame">
+<p class="alert" id="alert" role="alert"></p>
+<section id="give" hidden>
+<figure class="portrait"><img src="dog.jpg" alt="Milo, the dog in this fictional recovery campaign"><span class="code">CL / 001</span>
+<figcaption><span><b>Milo</b><br>Cedar Lane Rescue</span><span>Fictional campaign</span></figcaption></figure>
+<div id="checkout"></div>
+</section>
+<section id="sponsor" hidden></section>
+<section id="receipts" hidden></section>
+</main>
+<footer class="frame foot"><span>Cedar Lane Rescue is fictional. No real money moves.</span><span id="storage"></span></footer>
+<dialog id="modal"><h2 id="modalTitle"></h2><p id="modalText"></p><div class="buttons"><button class="neutral" id="cancel">Cancel</button><button class="cta" id="proceed">Continue</button></div></dialog>
+<script src="sponsor.js"></script>
+<script src="app.js"></script>
+</body></html>
