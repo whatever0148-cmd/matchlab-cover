@@ -25,11 +25,16 @@ Use **Sponsor desk** to compare recent weekly fees and reserve rules. Import syn
 
 ## Reproduce the analysis
 
-Open [MatchLab.ipynb](MatchLab.ipynb) in a Python 3 notebook environment with NumPy and run all cells in order. It embeds its inputs and needs no network or credentials. The statistical exercises use historical USD amounts. The checkout uses a separate fictional RM example.
+Open [MatchLab.ipynb](MatchLab.ipynb) in a Python 3 notebook environment with NumPy and run all cells in order. It embeds its inputs and needs no network or credentials. The notebook keeps historical US dollar and euro amounts separate. The checkout uses a separate fictional RM example.
 
 - [Gneezy, Keenan and Gneezy (2014)](https://doi.org/10.1126/science.1253932) studied campaign overhead. The [Harvard Dataverse field file](https://doi.org/10.7910/DVN/27366) used in the notebook is identified there as CC0. Covering card fees alone is a narrower intervention.
 - Nine open-source projects supplied historical contribution amounts through the [Open Collective public API](https://graphql-docs-v2.opencollective.com/). The notebook includes amounts grouped by week without donor identities. These records test forecasting behavior, not shelter conversion.
+- [Cat Heroes](https://opencollective.com/cat-heroes) supports stray cats in Thessaloniki. Section 5 replays 164 public contribution credits totaling €3,373 over 104 evaluation weeks. At the illustrative tariff, the four-week maximum left 15 weeks short versus 32 for the mean. The adaptive rule missed 23 weeks and left €153.98 less idle reserve than the maximum. These are simulated charges on historical receipts from one project. No endorsement, collaboration or increase in giving is implied.
 - Milo’s portrait was generated with OpenAI for this fictional demo. No real shelter gave permission to solicit funds. External sources retain their respective terms. No redistribution rights beyond those terms are asserted.
+
+## Optional anonymous usability study
+
+Open [the separate study](https://whatever0148-cmd.github.io/matchlab-cover/study/) or [its local page](docs/study/index.html). Volunteers compare a simulated gift with sponsor coverage against ordinary giving through randomized assignment. Each person sees one version. The browser records the version, simulated choice, completion and comprehension results locally. A participant may stop or delete the session. No records are automatically sent to the organizer. The exercise measures understanding and hypothetical choices. It cannot establish actual revenue.
 
 ## Validation plan
 
